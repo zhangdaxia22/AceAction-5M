@@ -5,14 +5,14 @@
 <meta name="theme-color" content="#080f13">
 <title>AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds</title>
 <meta name="description" content="AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds. A dataset connecting goals, visual observations, and keyboard-and-mouse actions across 3D games.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=f9657e8"><link rel="stylesheet" href="hero-mascot.css?v=f9657e8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261210-film"><link rel="stylesheet" href="hero-mascot.css?v=f9657e8">
 <script src="data.js?v=20261110-no-peace" defer></script><script src="app.js?v=f9657e8" defer></script>
 </head>
 <body>
 <a class="skip" href="#paper">Skip to main content</a>
 <header class="header shell">
 <a class="brand" href="#" aria-label="AceAction home"><svg viewBox="0 0 32 34" fill="none" aria-hidden="true"><path d="M3 29 16 4l13 25M9 21h14M12 29l4-8 4 8" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg><span>AceAction<span class="brand-dot">.</span></span></a>
-<nav aria-label="Main navigation"><a href="#paper">Overview</a><a href="https://huggingface.co/datasets/RUOXUAN123/AceAction-5m" target="_blank" rel="noopener noreferrer">Dataset</a><a href="https://github.com/zhangdaxia22/AceAction-5M" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+<nav aria-label="Main navigation"><a href="#paper">Overview</a><a href="#dataset-film">Video</a><a href="https://huggingface.co/datasets/RUOXUAN123/AceAction-5m" target="_blank" rel="noopener noreferrer">Dataset</a><a href="https://github.com/zhangdaxia22/AceAction-5M" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
 
 </header>
 <main>
@@ -27,7 +27,7 @@
 <div class="hero-paper-info">
 <div class="authors"><span>Ruoxuan Zhang</span><span>Kailing Li</span><span>Zheyuan Zhou</span><span>Boyang Chu</span><span>Yingshan Lei</span><span>Hongxia Xie</span><span>Liang Du</span><span>Zixun Sun</span></div>
 </div>
-<div class="hero-buttons"><a class="button primary" href="https://huggingface.co/datasets/RUOXUAN123/AceAction-5m" target="_blank" rel="noopener noreferrer">Hugging Face <span aria-hidden="true">↗</span></a><a class="button subtle" href="https://github.com/zhangdaxia22/AceAction-5M" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+<div class="hero-buttons"><a class="button primary" href="https://huggingface.co/datasets/RUOXUAN123/AceAction-5m" target="_blank" rel="noopener noreferrer">Hugging Face <span aria-hidden="true">↗</span></a><a class="button subtle" href="#dataset-film">Watch video <span aria-hidden="true">▶</span></a><a class="button subtle" href="https://github.com/zhangdaxia22/AceAction-5M" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
 </div>
 <div class="orbit-ui">
 <div class="orbit-controls" aria-label="3D gallery controls"><button id="rotation" aria-pressed="true" aria-label="Pause automatic rotation"><span id="rotation-icon">Ⅱ</span><span id="rotation-label">Auto-rotate</span></button><span class="control-divider"></span><button id="reset" aria-label="Reset 3D gallery view">↺ <span>Reset view</span></button></div>
@@ -35,6 +35,15 @@
 </section>
 <section class="numbers shell" aria-label="Dataset at a glance">
 <div><strong>41</strong><p>Games</p></div><div title="115,932,090 source action records, counted at each dataset's native time interval; not individual key presses or a resampled 16 Hz count."><strong>115.93<span>M</span></strong><p>Keyboard–mouse action records</p></div><div><strong>~5,180</strong><p>Hours of gameplay</p></div><div title="5,476,222 task instruction instances; not a count of globally unique instruction texts."><strong>5.48<span>M</span></strong><p>Task instruction instances</p></div>
+</section>
+<section class="dataset-film section shell" id="dataset-film" aria-labelledby="dataset-film-heading">
+<div class="film-heading"><h2 id="dataset-film-heading">AceAction in motion</h2><p>From task instructions and subgoals to keyboard-and-mouse actions, grounded in real gameplay.</p></div>
+<figure class="film-player">
+<video controls playsinline preload="none" poster="https://zhangdaxia22.github.io/AcePlayer/assets/aceaction-dataset-overview-poster.webp" width="1920" height="1080" aria-label="AceAction dataset overview video in English">
+<source src="https://zhangdaxia22.github.io/AcePlayer/assets/aceaction-dataset-overview-en.mp4" type="video/mp4">
+<a href="https://zhangdaxia22.github.io/AcePlayer/assets/aceaction-dataset-overview-en.mp4">Open the dataset overview video</a>
+</video>
+</figure>
 </section>
 </main>
 <footer class="footer shell"><a class="brand" href="#">AceAction<span class="brand-dot">.</span></a><a href="#">BACK TO TOP ↑</a></footer>
